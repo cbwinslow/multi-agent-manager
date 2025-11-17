@@ -1,0 +1,85 @@
+# .gitignore for Multi-Agent Manager
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+multi-agent-manager
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.html
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Configuration files (keep templates)
+*.yaml
+*.yml
+!.config.yaml.template
+!.config.yml.template
+
+# Data directories
+data/
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Build artifacts
+build/
+dist/
+release/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Profiling files
+*.prof
+*.pprof
+
+# Backup files
+*.bak
+*.backup
+
+# Cache directories
+.cache/
+*.cache
+
+# Local development
+.local/
+local/
